@@ -214,7 +214,7 @@ def layout(lang, path, title, desc, body, page='', head_extra='', og_img=None, a
     theme = 'noir'
     concept = ('<div class="concept" role="group" aria-label="Design concept"><span>Concept</span>'
                '<button data-t="noir">Noir</button><button data-t="ivory">Ivory</button><button data-t="pop">Pop</button></div>') if A.prototype else ''
-    og = og_img or A.base + '/assets/img/hero-noir-1920.webp'
+    og = og_img or A.base + '/assets/img/story-glow-1920.webp'
     hints = ['Baccarat', 'Sauvage', 'Oud', 'Vanilla', 'Dior', 'YSL']
     return f'''<!doctype html>
 <html lang="{lang}" dir="{t['dir']}" data-theme="{theme}">
@@ -501,7 +501,8 @@ def main():
     if ROOT:
         for f in ('fonts.css', 'styles.css'):
             fp = os.path.join(OUT, 'assets', f)
-            open(fp, 'w').write(rooted(open(fp).read(), f))
+            css = rooted(open(fp).read(), f)
+            open(fp, 'w').write(css)
     urls = []
     for lang in ('ar', 'en'):
         home(lang); urls.append(url(lang))
