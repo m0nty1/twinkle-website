@@ -27,33 +27,33 @@ T = {
   'dir': 'rtl', 'other': 'en', 'other_label': 'EN', 'home': 'الرئيسية',
   'nav': [('women', 'حريمي'), ('men', 'رجالي'), ('unisex', 'للجنسين'), ('oils', 'زيوت'), ('accessories', 'إكسسوارات')],
   'search': 'ابحث', 'search_ph': 'اكتب اسم العطر أو البرند…', 'shop': 'المتجر', 'menu': 'القائمة',
-  'anat_eyebrow': 'تشريح العطر', 'anat_title': 'كل عطر بيحكي حكايته على ٣ مراحل',
-  'anat': [('الافتتاحية', 'أول ١٥ دقيقة', 'برجموت، ليمون، فلفل وردي. الانطباع الأول اللي بيلفت النظر.'),
-           ('القلب', 'من ساعة لـ ٤ ساعات', 'ورد، ياسمين، زهر البرتقال. دي شخصية العطر الحقيقية.'),
-           ('القاعدة', 'لآخر اليوم', 'عود، عنبر، فانيليا، مسك. الأثر اللي بيفضل وراك.')],
+  'anat_eyebrow': 'مراحل الريحة', 'anat_title': 'البرفان بيتغير عليك إزاي؟',
+  'anat': [('الافتتاحية', 'أول ربع ساعة', 'أول ما ترشّ بتشم برجموت وليمون وفلفل وردي. دي بتطير بسرعة.'),
+           ('القلب', 'من ساعة لـ ٤ ساعات', 'بعد شوية يبان الورد والياسمين. ودي الريحة اللي هتفضل معاك أغلب اليوم.'),
+           ('القاعدة', 'لآخر اليوم', 'في الآخر بيفضل العود والعنبر والفانيليا والمسك. ودي اللي بتلاقيها في هدومك تاني يوم.')],
   'vband': ['تويـنكل', 'العطر اللي بيلمع زيّك'],
-  'hero_l1': 'العطر اللي', 'hero_l2': 'بيلمع زيّك', 'hero_p': 'عطور مستوحاة من أشهر البيوت العالمية، بتركيز عالي وثبات طول اليوم، وبسعر حقيقي.',
-  'hero_cta': 'اكتشف العطور', 'hero_cta2': 'الأكثر مبيعاً',
-  'marquee': ['ثبات طول اليوم', 'شحن لكل مصر', 'الدفع عند الاستلام', 'جرّبه في فروعنا', 'تغليف هدايا فاخر', 'متركب في مصر'],
-  'cats_eyebrow': 'المجموعات', 'cats_title': 'لكل مزاج عطر', 'view_all': 'شوف الكل',
+  'hero_l1': 'العطر اللي', 'hero_l2': 'بيلمع زيّك', 'hero_p': 'ريحة البرفانات اللي بتحبها، متركبة عندنا في مصر وبتثبت معاك اليوم كله. والسعر يفرق معاك كتير.',
+  'hero_cta': 'شوف العطور', 'hero_cta2': 'الأكثر مبيعاً',
+  'marquee': ['الدفع عند الاستلام', 'بنشحن لكل المحافظات', 'تقدر تشمّه في الفرع الأول', 'متركب في مصر'],
+  'cats_eyebrow': 'الأقسام', 'cats_title': 'تحب تبدأ منين؟', 'view_all': 'شوف الكل',
   'tiles': {'women': ('حريمي', 'ورد، فانيلا، مسك'), 'men': ('رجالي', 'خشب، توابل، جلد'), 'unisex': ('للجنسين', 'للكل'),
-            'oils': ('زيوت عطرية', 'تركيز أعلى'), 'oriental': ('الشرقي', 'عود وعنبر وتراث'), 'accessories': ('إكسسوارات', 'لمسة تكمّل اللوك')},
+            'oils': ('زيوت عطرية', 'تركيز أعلى'), 'oriental': ('الشرقي', 'عود وعنبر'), 'accessories': ('إكسسوارات', 'سلاسل وأساور وحلقان')},
   'best_eyebrow': 'الأكثر طلباً', 'best_title': 'اللي الناس بترجعله تاني',
-  'story_eyebrow': 'إزاي بنعملها', 'story_title': 'إحساس فخم. <em>سعر حقيقي.</em>',
-  'story_p': 'Twinkle بدأت بصحوبية عمر بين أيمن وعلي. علي بيركّب كل عطر بنفسه، بنفس روح العطر الأصلي، وبتركيز يعيش معاك. من غير مبالغة في السعر، ومن غير ما تتنازل عن الإحساس.',
+  'story_eyebrow': 'مين إحنا', 'story_title': 'بدأت <em>بصاحبين</em>',
+  'story_p': 'أيمن وعلي صحاب من زمان. علي هو اللي بيركّب كل عطر بإيده، ويفضل يظبط فيه لحد ما يبقى قريب من الأصلي ويثبت على الجلد. الفكرة بسيطة: ريحة حلوة من غير ما تدفع تمن الاسم.',
   'stats': [('+480', 'عطر وزيت'), ('3', 'فروع في القاهرة'), ('4.8★', 'تقييم Google')],
-  'story_cta': 'حكايتنا',
+  'story_cta': 'اعرف أكتر',
   'mood_eyebrow': 'مش عارف تختار؟', 'mood_title': 'اختار على مزاجك',
   'moods': [('fresh', '🌊', 'منعش', 'حمضيات وبحر للصبح', '#5fb3d9'), ('sweet', '🍯', 'حلو', 'فانيلا وكراميل', '#e9a35b'),
             ('woody', '🌲', 'خشبي', 'صندل وأرز', '#8a6a3f'), ('oud', '🔥', 'عود وشرقي', 'عود وعنبر وبخور', '#a33b2a')],
-  'rev_eyebrow': 'آراء عملاءنا', 'rev_title': 'ريحتها بتتسأل عنها',
+  'rev_eyebrow': 'من جوجل', 'rev_title': 'اللي الناس كتبوه علينا',
   'reviews': [('أحلى حاجة إن الريحة ثابتة لآخر اليوم، وناس كتير سألتني لابسة إيه.', 'عميلة من التجمع'),
               ('جربت الأصلي وجربت Twinkle، بصراحة الفرق مش باين والسعر مفيش مقارنة.', 'عميل من مدينة نصر'),
               ('التغليف شيك جداً وجه في يوم واحد. هشتري تاني أكيد.', 'عميلة من الإسكندرية')],
   'branches_eyebrow': 'فروعنا', 'branches_title': 'تعالى شمّ بنفسك',
   'branches': [('سفن ستارز مول', 'الدور الأرضي جنب صيدلية سيف، التجمع · 11 ص – 11 م'), ('كشك كارفور البنفسج', 'جنب مدخل كارفور، البنفسج، التجمع'), ('نادي الأهلي', 'جوه النادي، مدينة نصر')],
-  'band_title': 'هدية تلمع', 'band_p': 'تغليف هدايا فاخر لكل طلب. قولنا الاسم ونكتب الكارت.', 'band_cta': 'اطلب على واتساب',
-  'ft_about': 'عطور مستوحاة من أشهر البيوت العالمية، متركبة في مصر بحب.',
+  'band_title': 'هتجيبه هدية؟', 'band_p': 'ابعتلنا على واتساب، قولنا هتجيب إيه ولمين، وإحنا نجهزهولك.', 'band_cta': 'كلمنا على واتساب',
+  'ft_about': 'عطور مستوحاة من براندات عالمية، بنركّبها هنا في مصر.',
   'ft_shop': 'تسوّق', 'ft_help': 'مساعدة', 'ft_follow': 'تابعنا',
   'help': [('pages/shipping-policy', 'الشحن والتوصيل'), ('pages/refund-policy', 'الاسترجاع'), ('pages/contact', 'تواصل معانا'), ('pages/about', 'عن Twinkle')],
   'rights': 'كل الحقوق محفوظة', 'inspired': 'مستوحى من', 'from': 'من', 'egp': 'ج.م',
@@ -63,45 +63,45 @@ T = {
   'perks': ['كاش، إنستاباي أو محفظة', 'القاهرة والجيزة في يومين', 'تبديل سهل'],
   'notes': 'مكونات العطر', 'top': 'الافتتاحية', 'heart': 'القلب', 'base': 'القاعدة',
   'related': 'ممكن يعجبك كمان', 'quick': 'شوف التفاصيل',
-  'col': {'women': ('عطور حريمي', 'ورد وفانيلا ومسك. ريحة بتفضل في المكان بعد ما تمشي.'),
-          'men': ('عطور رجالي', 'خشب وتوابل وجلد. حضور من غير ما تتكلم.'),
-          'unisex': ('عطور للجنسين', 'ريحة واحدة تليق على الكل.'),
-          'oils': ('زيوت عطرية', 'تركيز أعلى وثبات أطول، نفس العطور اللي بتحبها.'),
-          'best-sellers': ('الأكثر مبيعاً', 'اللي الناس بترجعله تاني وتالت.'),
-          'accessories': ('إكسسوارات Twinkle', 'سلاسل وأساور وحلقان تكمّل ريحتك.')},
+  'col': {'women': ('عطور حريمي', 'كل العطور الحريمي عندنا في مكان واحد.'),
+          'men': ('عطور رجالي', 'كل العطور الرجالي عندنا في مكان واحد.'),
+          'unisex': ('عطور للجنسين', 'روايح تنفع للراجل والست.'),
+          'oils': ('زيوت عطرية', 'نفس الروايح بس زيت، وتركيزها أعلى.'),
+          'best-sellers': ('الأكثر مبيعاً', 'أكتر حاجات بتتطلب عندنا.'),
+          'accessories': ('إكسسوارات Twinkle', 'سلاسل وأساور وحلقان.')},
   'about_title': 'حكاية Twinkle', 'tagline': 'العطر اللي بيلمع زيّك',
  },
  'en': {
   'dir': 'ltr', 'other': 'ar', 'other_label': 'عربي', 'home': 'Home',
   'nav': [('women', 'Women'), ('men', 'Men'), ('unisex', 'Unisex'), ('oils', 'Oils'), ('accessories', 'Accessories')],
   'search': 'Search', 'search_ph': 'Search a scent or the original brand…', 'shop': 'Shop', 'menu': 'Menu',
-  'anat_eyebrow': 'Anatomy of a scent', 'anat_title': 'Every scent tells its story in three acts',
-  'anat': [('Top notes', 'The first 15 minutes', 'Bergamot, lemon, pink pepper. The first impression that turns heads.'),
-           ('Heart', '1 to 4 hours', 'Rose, jasmine, orange blossom. The true character of the scent.'),
-           ('Base', 'Until the end of the day', 'Oud, amber, vanilla, musk. The trail you leave behind.')],
+  'anat_eyebrow': 'Notes 101', 'anat_title': 'How a perfume changes on you',
+  'anat': [('Top notes', 'First 15 minutes', 'Right after you spray: bergamot, lemon, pink pepper. These fade fast.'),
+           ('Heart', '1 to 4 hours', 'Then rose and jasmine come through. This is what you smell most of the day.'),
+           ('Base', 'End of the day', 'Oud, amber, vanilla and musk stay last. That is what you still smell on your shirt the next day.')],
   'vband': ['Twinkle', 'Find the one that twinkles'],
-  'hero_l1': 'Find the one', 'hero_l2': 'that twinkles like you', 'hero_p': 'Fragrances inspired by the world’s great houses — high concentration, all-day trail, honest price.',
-  'hero_cta': 'Explore fragrances', 'hero_cta2': 'Best sellers',
-  'marquee': ['All-day longevity', 'Shipping all over Egypt', 'Cash on delivery', 'Try it in our boutiques', 'Luxury gift wrapping', 'Blended in Egypt'],
-  'cats_eyebrow': 'Collections', 'cats_title': 'A scent for every mood', 'view_all': 'View all',
+  'hero_l1': 'Find the one', 'hero_l2': 'that twinkles like you', 'hero_p': 'The perfumes you already love, blended here in Egypt. They last all day and cost a lot less.',
+  'hero_cta': 'See the perfumes', 'hero_cta2': 'Best sellers',
+  'marquee': ['Cash on delivery', 'We ship to every governorate', 'Smell it in a branch first', 'Made in Egypt'],
+  'cats_eyebrow': 'Shop', 'cats_title': 'Where do you want to start?', 'view_all': 'View all',
   'tiles': {'women': ('Women', 'Rose, vanilla, musk'), 'men': ('Men', 'Woods, spice, leather'), 'unisex': ('Unisex', 'For everyone'),
-            'oils': ('Perfume oils', 'Richer concentration'), 'oriental': ('Oriental', 'Oud, amber, heritage'), 'accessories': ('Accessories', 'Finish the look')},
-  'best_eyebrow': 'Most loved', 'best_title': 'The ones people come back for',
-  'story_eyebrow': 'How we make it', 'story_title': 'Luxury feel. <em>Honest price.</em>',
-  'story_p': 'Twinkle began with a lifelong friendship between Ayman and Ali. Ali blends every scent himself, true to the spirit of the original and built to last on skin. No inflated price tag, no compromise on the feeling.',
+            'oils': ('Perfume oils', 'Richer concentration'), 'oriental': ('Oriental', 'Oud and amber'), 'accessories': ('Accessories', 'Necklaces, bracelets, earrings')},
+  'best_eyebrow': 'Best sellers', 'best_title': 'What people reorder',
+  'story_eyebrow': 'Who we are', 'story_title': 'It started with <em>two friends</em>',
+  'story_p': 'Ayman and Ali have been friends for years. Ali mixes every scent himself and keeps adjusting it until it is close to the original and stays on your skin. The idea is simple: smell great without paying for the brand name.',
   'stats': [('480+', 'Scents & oils'), ('3', 'Cairo boutiques'), ('4.8★', 'Google rating')],
-  'story_cta': 'Our story',
-  'mood_eyebrow': 'Not sure where to start?', 'mood_title': 'Shop by mood',
+  'story_cta': 'Read more',
+  'mood_eyebrow': 'Not sure where to start?', 'mood_title': 'Pick by mood',
   'moods': [('fresh', '🌊', 'Fresh', 'Citrus & sea, for daytime', '#5fb3d9'), ('sweet', '🍯', 'Sweet', 'Vanilla & caramel', '#e9a35b'),
             ('woody', '🌲', 'Woody', 'Sandalwood & cedar', '#8a6a3f'), ('oud', '🔥', 'Oud & Oriental', 'Oud, amber, incense', '#a33b2a')],
-  'rev_eyebrow': 'Reviews', 'rev_title': 'The scent people ask about',
+  'rev_eyebrow': 'From Google', 'rev_title': 'What people wrote about us',
   'reviews': [('It lasts until the end of the day — people keep asking what I’m wearing.', 'Customer, New Cairo'),
               ('I tried the original and Twinkle side by side. Honestly, hard to tell — and the price is no contest.', 'Customer, Nasr City'),
               ('Beautiful packaging and it arrived the next day. Ordering again.', 'Customer, Alexandria')],
-  'branches_eyebrow': 'Boutiques', 'branches_title': 'Come smell it yourself',
+  'branches_eyebrow': 'Branches', 'branches_title': 'Come smell it yourself',
   'branches': [('Seven Stars Mall', 'Ground floor next to Seif Pharmacy, New Cairo · 11am – 11pm'), ('Carrefour El Banafseg kiosk', 'Next to the Carrefour entrance, El Banafseg, New Cairo'), ('Al Ahly Club', 'Inside the club, Nasr City')],
-  'band_title': 'A gift that twinkles', 'band_p': 'Luxury gift wrapping on every order. Tell us the name, we’ll write the card.', 'band_cta': 'Order on WhatsApp',
-  'ft_about': 'Fragrances inspired by the world’s great houses, blended in Egypt with love.',
+  'band_title': 'Buying it as a gift?', 'band_p': 'Message us on WhatsApp, tell us what you want and who it is for, and we will get it ready.', 'band_cta': 'Message us on WhatsApp',
+  'ft_about': 'Perfumes inspired by big international brands, blended here in Egypt.',
   'ft_shop': 'Shop', 'ft_help': 'Help', 'ft_follow': 'Follow',
   'help': [('pages/shipping-policy', 'Shipping'), ('pages/refund-policy', 'Returns'), ('pages/contact', 'Contact'), ('pages/about', 'About Twinkle')],
   'rights': 'All rights reserved', 'inspired': 'Inspired by', 'from': 'From', 'egp': 'EGP',
@@ -110,13 +110,13 @@ T = {
   'type': 'Type', 'size': 'Size', 'perfume': 'Perfume', 'oil': 'Oil', 'buy': 'Buy now', 'wa': 'Ask on WhatsApp',
   'perks': ['Cash, InstaPay or wallet', 'Cairo & Giza in 2 days', 'Easy exchange'],
   'notes': 'Fragrance notes', 'top': 'Top', 'heart': 'Heart', 'base': 'Base',
-  'related': 'You may also love', 'quick': 'View details',
-  'col': {'women': ('Women’s fragrances', 'Rose, vanilla and musk — a trail that stays after you leave.'),
-          'men': ('Men’s fragrances', 'Woods, spice and leather — presence without a word.'),
-          'unisex': ('Unisex fragrances', 'One scent, made for everyone.'),
-          'oils': ('Perfume oils', 'Richer concentration, longer wear, the scents you love.'),
-          'best-sellers': ('Best sellers', 'The ones people come back for again and again.'),
-          'accessories': ('Twinkle accessories', 'Necklaces, bracelets and earrings to finish your scent.')},
+  'related': 'You might also like', 'quick': 'View details',
+  'col': {'women': ('Women’s perfumes', 'All our women’s perfumes in one place.'),
+          'men': ('Men’s perfumes', 'All our men’s perfumes in one place.'),
+          'unisex': ('Unisex perfumes', 'Scents that work for anyone.'),
+          'oils': ('Perfume oils', 'The same scents as oil, more concentrated.'),
+          'best-sellers': ('Best sellers', 'What sells the most.'),
+          'accessories': ('Twinkle accessories', 'Necklaces, bracelets and earrings.')},
   'about_title': 'The Twinkle story', 'tagline': 'Find the one that twinkles like you',
  }}
 
@@ -312,7 +312,8 @@ def home(lang):
     revs = ''.join(f'<figure class="review"><div class="stars">★★★★★</div><p dir="auto">“{E(q)}”</p><figcaption class="muted">{E(w)} · Google</figcaption></figure>' for w, q in REVIEWS)
     brs = ''.join(f'<div class="branch rv"><b>{n}</b><span class="muted">{a}</span></div>' for n, a in t['branches'])
     mq = ''.join(f'<span>{m}</span>' for m in t['marquee'] * 2)
-    steps = ''.join(f'<li class="anat__st"><span class="anat__k">0{i + 1}</span><div><b class="display">{a}</b><small>{b}</small><p class="muted">{c}</p></div></li>' for i, (a, b, c) in enumerate(t['anat']))
+    an_img = ['cat-unisex', 'cat-women', 'cat-oriental']
+    steps = ''.join(f'<li class="anat__st"><div class="anat__thumb">{pic(an_img[i], "", sizes="100vw")}</div><span class="anat__k">0{i + 1}</span><div><b class="display">{a}</b><small>{b}</small><p class="muted">{c}</p></div></li>' for i, (a, b, c) in enumerate(t['anat']))
     vb = ''.join(f'<span>{t["vband"][0]}</span><em>✦</em><span class="o">{t["vband"][1]}</span><em>✦</em>' for _ in range(3))
     body = f'''
 <section class="hero">
@@ -330,10 +331,10 @@ def home(lang):
  <div class="sec-head"><div><p class="eyebrow">{t['cats_eyebrow']}</p><h2 class="display h2">{t['cats_title']}</h2></div></div>
  <div class="bento">{tile_html}</div>
 </section>
-<section class="anat" aria-label="{t['anat_eyebrow']}"><div class="anat__pin">
+<section class="anat" aria-label="{t['anat_eyebrow']}"><div class="anat__pin"><div class="anat__bg" aria-hidden="true"><canvas class="anat__dust"></canvas><i class="anat__glow"></i><i class="anat__glow anat__glow--2"></i></div>
  <div class="anat__text"><p class="eyebrow">{t['anat_eyebrow']}</p><h2 class="display h2">{t['anat_title']}</h2>
   <ol class="anat__steps">{steps}</ol>
-  <div class="anat__bar"><i></i></div></div>
+  <div class="anat__bar"><i></i></div><p class="anat__hint">{'كمّل نزول' if lang == 'ar' else 'Keep scrolling'} <span>↓</span></p></div>
  <div class="anat__media">{pic('cat-unisex', '', 'anat__img', sizes='(max-width:860px) 100vw, 45vw')}{pic('cat-women', '', 'anat__img', sizes='(max-width:860px) 100vw, 45vw')}{pic('cat-oriental', '', 'anat__img', sizes='(max-width:860px) 100vw, 45vw')}
   <svg class="anat__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" pathLength="1"/></svg><span class="anat__num">01</span></div>
 </div></section>
@@ -367,7 +368,7 @@ def home(lang):
 </section>'''
     ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Twinkle Perfume', 'url': A.base, 'logo': A.base + '/assets/logo/twinkle-favicon-512.png',
           'sameAs': ['https://www.instagram.com/twinkleperfume/', 'https://www.facebook.com/twinkle.perfumes', 'https://www.tiktok.com/@twinkleperfumes']}
-    title = 'Twinkle Perfume | عطور مستوحاة من أشهر البراندات' if lang == 'ar' else 'Twinkle Perfume | Inspired fragrances, honest prices'
+    title = 'Twinkle Perfume | عطور مستوحاة من أشهر البراندات' if lang == 'ar' else 'Twinkle Perfume | Perfumes inspired by big brands, made in Egypt'
     write(url(lang), layout(lang, '', title, t['hero_p'], body, 'page-home', f'<script type="application/ld+json">{json.dumps(ld)}</script>', solid=False))
 
 

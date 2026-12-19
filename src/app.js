@@ -177,3 +177,35 @@
     });
   }
 })();
+
+/* anatomy: gold dust background + phone reveal */
+(() => {
+  const a = document.querySelector('.anat'); if (!a) return;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mob = matchMedia('(max-width:860px)');
+  // phones: plain stacked cards that fade in as they arrive (no pinning)
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+  a.querySelectorAll('.anat__st').forEach(s => io.observe(s));
+  // desktop: hide the hint at the end
+  addEventListener('scroll', () => { const r = a.getBoundingClientRect(); a.classList.toggle('done', r.bottom < innerHeight * 1.15); }, { passive: true });
+  if (RM) return;
+  const c = a.querySelector('.anat__dust'), x = c.getContext('2d');
+  let W, H, run = false, ps = [];
+  const size = () => { const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio, 2); W = r.width; H = r.height; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
+    ps = Array.from({ length: mob.matches ? 28 : 60 }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.8 + .4, v: Math.random() * .35 + .12, s: Math.random() * 6.28, a: Math.random() * .6 + .25 })); };
+  let lastY = scrollY, push = 0;
+  const tick = () => {
+    if (!run) return;
+    const dy = scrollY - lastY; lastY = scrollY; push = push * .9 + dy * .04;   // scrolling stirs the dust
+    x.clearRect(0, 0, W, H);
+    for (const p of ps) {
+      p.y -= p.v + push; p.s += .01; p.x += Math.sin(p.s) * .3;
+      if (p.y < -5) { p.y = H + 5; p.x = Math.random() * W; } if (p.y > H + 5) p.y = -5;
+      x.globalAlpha = p.a * (.6 + .4 * Math.sin(p.s * 3)); x.fillStyle = '#e2c27f';
+      x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283); x.fill();
+    }
+    requestAnimationFrame(tick);
+  };
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && !run) { run = true; size(); requestAnimationFrame(tick); } else if (!e.isIntersecting) run = false; }).observe(a);
+  addEventListener('resize', () => run && size());
+})();
