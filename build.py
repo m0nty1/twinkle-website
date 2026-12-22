@@ -69,6 +69,15 @@ T = {
           'oils': ('زيوت عطرية', 'نفس الروايح بس زيت، وتركيزها أعلى.'),
           'best-sellers': ('الأكثر مبيعاً', 'أكتر حاجات بتتطلب عندنا.'),
           'accessories': ('إكسسوارات Twinkle', 'سلاسل وأساور وحلقان.')},
+  'fav_title': 'المفضلة', 'fav_empty': 'لسه مفيش حاجة هنا. دوس على القلب اللي على أي عطر وهيتحفظ هنا.', 'fav_wa': 'ابعت المفضلة على واتساب',
+  'seen_title': 'شفتهم قبل كده', 'finder': 'ساعدني أختار', 'share': 'شارك', 'copied': 'اتنسخ اللينك',
+  'open_now': 'مفتوح دلوقتي', 'closed_now': 'مقفول دلوقتي', 'directions': 'الاتجاهات',
+  'quiz_eyebrow': 'مش عارف تختار؟', 'quiz_title': 'جاوب على ٤ أسئلة ونقولك تجرب إيه',
+  'quiz': [('هتجيبه لمين؟', [('women', 'ليا (حريمي)'), ('men', 'ليا (رجالي)'), ('any', 'مش فارقة')]),
+           ('بتحب الريحة تبقى عاملة إزاي؟', [('fresh', 'منعشة ونضيفة'), ('sweet', 'حلوة زي الفانيليا'), ('floral', 'ورد'), ('woody', 'خشب'), ('oud', 'عود وعنبر'), ('spicy', 'فيها توابل')]),
+           ('هتحطه إمتى أكتر؟', [('day', 'الصبح والشغل'), ('night', 'خروجات بالليل'), ('all', 'كل يوم وأي وقت')]),
+           ('ميزانيتك للـ ٦٠ مل؟', [('599', 'لحد 599 ج.م'), ('799', 'لحد 799 ج.م'), ('any', 'مش فارقة')])],
+  'quiz_res': 'دي أقرب حاجات ليك', 'quiz_again': 'جاوب تاني', 'quiz_wa': 'اسأل فريقنا على واتساب', 'next': 'التالي', 'back': 'رجوع',
   'about_title': 'حكاية Twinkle', 'tagline': 'العطر اللي بيلمع زيّك',
  },
  'en': {
@@ -117,6 +126,15 @@ T = {
           'oils': ('Perfume oils', 'The same scents as oil, more concentrated.'),
           'best-sellers': ('Best sellers', 'What sells the most.'),
           'accessories': ('Twinkle accessories', 'Necklaces, bracelets and earrings.')},
+  'fav_title': 'Favourites', 'fav_empty': 'Nothing here yet. Tap the heart on any perfume and it will be saved here.', 'fav_wa': 'Send my favourites on WhatsApp',
+  'seen_title': 'You looked at these', 'finder': 'Help me choose', 'share': 'Share', 'copied': 'Link copied',
+  'open_now': 'Open now', 'closed_now': 'Closed now', 'directions': 'Directions',
+  'quiz_eyebrow': 'Not sure?', 'quiz_title': 'Answer 4 questions and we will tell you what to try',
+  'quiz': [('Who is it for?', [('women', 'Me (women)'), ('men', 'Me (men)'), ('any', 'Doesn’t matter')]),
+           ('What kind of smell do you like?', [('fresh', 'Fresh and clean'), ('sweet', 'Sweet, like vanilla'), ('floral', 'Flowers'), ('woody', 'Wood'), ('oud', 'Oud and amber'), ('spicy', 'A bit spicy')]),
+           ('When will you wear it most?', [('day', 'Daytime and work'), ('night', 'Nights out'), ('all', 'Every day')]),
+           ('Budget for 60 ml?', [('599', 'Up to EGP 599'), ('799', 'Up to EGP 799'), ('any', 'Doesn’t matter')])],
+  'quiz_res': 'These are the closest to what you want', 'quiz_again': 'Start again', 'quiz_wa': 'Ask our team on WhatsApp', 'next': 'Next', 'back': 'Back',
   'about_title': 'The Twinkle story', 'tagline': 'Find the one that twinkles like you',
  }}
 
@@ -132,6 +150,10 @@ FAM_WORDS = {'fresh': ['fresh', 'citrus', 'aquatic', 'marine', 'green', 'ozonic'
              'oud': ['oud', 'amber', 'smoky', 'balsamic', 'incense', 'leather', 'animalic', 'musky'], 'spicy': ['spicy', 'warm spicy', 'fresh spicy', 'cinnamon']}
 
 ICON = {
+ 'fav': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>',
+ 'pin': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>',
+ 'share': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7h14v-7"/></svg>',
+ 'spark': '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 4.8 2.6 7.4 8 8-5.4.6-7.4 3.2-8 8-.6-4.8-2.6-7.4-8-8 5.4-.6 7.4-3.2 8-8Z"/></svg>',
  'search': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
  'bag': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
  'menu': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16M4 16h10"/></svg>',
@@ -186,6 +208,22 @@ def families(p):
     return ' '.join(k for k, ws in FAM_WORDS.items() if any(w in acc for w in ws))
 
 
+BR_MAP = ['Seven Stars Mall New Cairo', 'Carrefour El Banafseg New Cairo', 'Al Ahly Club Nasr City']
+BR_HOURS = [(11, 23), None, None]
+
+
+def branches_html(lang):
+    t = T[lang]
+    out = ''
+    for i, (n, a) in enumerate(t['branches']):
+        h = BR_HOURS[i]
+        badge = f'<span class="open-badge" data-open="{h[0]}-{h[1]}"></span>' if h else ''
+        q = BR_MAP[i].replace(' ', '+')
+        out += (f'<div class="branch rv"><b>{n} {badge}</b><span class="muted">{a}</span>'
+                f'<a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query={q}" rel="noopener">{ICON["pin"]} {t["directions"]}</a></div>')
+    return out
+
+
 def card(p, lang, eager=False):
     eb, name, _ = display_name(p, lang)
     pr = p['from']
@@ -193,7 +231,7 @@ def card(p, lang, eager=False):
     best = '<span class="card__badge">' + ('الأكثر مبيعاً' if lang == 'ar' else 'Best seller') + '</span>' if 'best-sellers' in p['cats'] else ''
     return (f'<a class="card" href="{url(lang, "products/" + p["slug"])}" data-p="{pr or 0}" data-o="{p.get("_o", 0)}" data-n="{E(name)}" data-f="{families(p)}">'
             f'<div class="card__img">{best}<img src="{img_src(p)}" alt="{E(p["name"])}" width="480" height="480" loading="{"eager" if eager else "lazy"}" decoding="async">'
-            f'<span class="card__quick">{T[lang]["quick"]}</span></div>'
+            f'<span class="card__quick">{T[lang]["quick"]}</span><button class="fav" type="button" data-fav="{p["slug"]}" aria-label="{T[lang]["fav_title"]}" aria-pressed="false">{ICON["fav"]}</button></div>'
             f'<div><div class="card__in">{E(eb)}</div><h3 class="card__name">{E(name)}</h3>'
             f'<div class="card__price">{lab}{price(lang, pr)}</div></div></a>')
 
@@ -240,14 +278,15 @@ def layout(lang, path, title, desc, body, page='', head_extra='', og_img=None, a
  <div class="hdr__tools">
   <a class="lang" href="{url(other, alt_path)}" hreflang="{other}">{t['other_label']}</a>
   <button class="icon-btn" data-open-search aria-label="{t['search']}">{ICON['search']}</button>
+  <a class="icon-btn fav-link" href="{url(lang, 'pages/favorites')}" aria-label="{t['fav_title']}">{ICON['fav']}<span class="fav-count" hidden></span></a>
   <a class="icon-btn" href="{A.shop}/cart" aria-label="{t['shop']}">{ICON['bag']}</a>
  </div></div></header>
 <div class="drawer"><div class="drawer__bg" data-close-menu></div><nav class="drawer__panel">
  <button class="icon-btn" data-close-menu aria-label="close">{ICON['close']}</button>{dnav}
- <a class="big" href="{url(lang, 'pages/about')}">{t['about_title']}</a>
+ <a class="big" href="{url(lang, 'pages/finder')}">{t['finder']} ✦</a><a class="big" href="{url(lang, 'pages/favorites')}">{t['fav_title']}</a><a class="big" href="{url(lang, 'pages/about')}">{t['about_title']}</a>
  <div class="drawer__foot"><a class="btn btn--ghost" href="{url(other, alt_path)}">{t['other_label']}</a><a class="btn" href="https://wa.me/{WA}">{ICON['wa']} WhatsApp</a></div>
 </nav></div>
-<main id="main">{body}</main>
+<main id="main" data-idx="{url(lang)}search.json" data-wa="{WA}">{body}</main>
 <footer class="ftr"><div class="wrap">
  <div class="ftr__grid">
   <div><img src="/assets/logo/twinkle-star.svg" alt="" width="54" height="54" loading="lazy"><p class="muted" style="max-width:340px">{t['ft_about']}</p></div>
@@ -310,14 +349,14 @@ def home(lang):
         f'<span class="arrow">{ICON["ne"]}</span><span><b>{t["tiles"][k][0]}</b><small>{t["tiles"][k][1]}</small></span></a>' for k, cls, im in tiles)
     moods = ''.join(f'<a class="mood rv" style="--c:{c}" href="{url(lang, "collections/women")}?f={k}"><i class="orb"></i><span><b>{n}</b><br><small>{s}</small></span></a>' for k, ic, n, s, c in t['moods'])
     revs = ''.join(f'<figure class="review"><div class="stars">★★★★★</div><p dir="auto">“{E(q)}”</p><figcaption class="muted">{E(w)} · Google</figcaption></figure>' for w, q in REVIEWS)
-    brs = ''.join(f'<div class="branch rv"><b>{n}</b><span class="muted">{a}</span></div>' for n, a in t['branches'])
+    brs = branches_html(lang)
     mq = ''.join(f'<span>{m}</span>' for m in t['marquee'] * 2)
     an_img = ['cat-unisex', 'cat-women', 'cat-oriental']
     steps = ''.join(f'<li class="anat__st"><div class="anat__thumb">{pic(an_img[i], "", sizes="100vw")}</div><span class="anat__k">0{i + 1}</span><div><b class="display">{a}</b><small>{b}</small><p class="muted">{c}</p></div></li>' for i, (a, b, c) in enumerate(t['anat']))
     vb = ''.join(f'<span>{t["vband"][0]}</span><em>✦</em><span class="o">{t["vband"][1]}</span><em>✦</em>' for _ in range(3))
     body = f'''
 <section class="hero">
- <div class="hero__media">{pic('story-glow', 'Twinkle perfume bottles', 'theme-img theme-img--noir', eager=True)}{pic('hero-ivory', '', 'theme-img theme-img--ivory')}{pic('hero-pop', '', 'theme-img theme-img--pop')}</div>
+ <div class="hero__media">{pic('story-glow', 'Twinkle perfume bottles', 'theme-img theme-img--noir', eager=True)}{pic('hero-ivory', '', 'theme-img theme-img--ivory')}{pic('hero-pop', '', 'theme-img theme-img--pop')}</div><canvas class="hero__dust" aria-hidden="true"></canvas><div class="hero__spot" aria-hidden="true"></div>
  <div class="hero__in"><div class="hero__copy">
   <p class="eyebrow fade-in" style="margin:0 0 18px;opacity:0">Twinkle Perfume · {'القاهرة' if lang == 'ar' else 'Cairo'}</p>
   <h1 class="display h1"><span class="reveal-line"><span>{t['hero_l1']}</span></span><span class="reveal-line"><span>{t['hero_l2']}</span></span></h1>
@@ -353,7 +392,9 @@ def home(lang):
  <div class="sec-head"><div><p class="eyebrow">{t['mood_eyebrow']}</p><h2 class="display h2">{t['mood_title']}</h2></div></div>
  <div class="moods">{moods}</div>
 </section>
-<section class="wrap"><a class="band rv" href="https://wa.me/{WA}">{pic('story-sand', '', sizes='100vw')}<div><p class="eyebrow" style="color:#fff">Gift</p><h2 class="display h2">{t['band_title']}</h2><p style="max-width:460px;margin:14px auto 26px;opacity:.9">{t['band_p']}</p><span class="btn btn--gold">{ICON['wa']} {t['band_cta']}</span></div></a></section>
+<section class="sec wrap" style="padding-top:0"><a class="finder-cta rv" href="{url(lang, 'pages/finder')}"><span class="finder-cta__star">{ICON['spark']}</span><span><small class="eyebrow">{t['quiz_eyebrow']}</small><b class="display">{t['quiz_title']}</b></span><span class="btn btn--gold">{t['finder']}</span></a></section>
+<section class="sec wrap seen" data-seen="" hidden style="padding-top:0"><div class="sec-head"><h2 class="display h2">{t['seen_title']}</h2></div><div class="rail" data-seen-rail></div></section>
+<section class="wrap"><a class="band rv" href="https://wa.me/{WA}">{pic('story-sand', '', sizes='100vw')}<div><p class="eyebrow" style="color:#fff">{'هدايا' if lang == 'ar' else 'Gifts'}</p><h2 class="display h2">{t['band_title']}</h2><p style="max-width:460px;margin:14px auto 26px;opacity:.9">{t['band_p']}</p><span class="btn btn--gold">{ICON['wa']} {t['band_cta']}</span></div></a></section>
 <section class="sec wrap">
  <div class="sec-head"><div><p class="eyebrow">{t['tiles']['accessories'][0]}</p><h2 class="display h2">{t['tiles']['accessories'][1]}</h2></div><a class="link-arrow" href="{url(lang, 'collections/accessories')}">{t['view_all']} {ICON['arrow']}</a></div>
  <div class="rail">{''.join(card(p, lang) for p in acc)}</div>
@@ -440,6 +481,7 @@ def product(lang, p, rel):
   {crumbs}
   <p class="eyebrow" style="margin-top:22px">{E(eb)}</p>
   <h1 class="pdp__title">{E(name)}</h1>
+  <div class="pdp__tools"><button class="pill-btn" type="button" data-fav="{p['slug']}" aria-pressed="false">{ICON['fav']} <span>{t['fav_title']}</span></button><button class="pill-btn" type="button" data-share>{ICON['share']} <span>{t['share']}</span></button></div>
   <div class="pdp__price"><span id="price">{price(lang, first_price)}</span></div>
   {seg}{sizes}
   <div class="buy"><a class="btn btn--gold" data-buy href="{shop_url}">{ICON['bag']} <span id="buylabel">{t['buy']}</span></a><a class="wa" id="wa" href="https://wa.me/{WA}" aria-label="{t['wa']}">{ICON['wa']}</a></div>
@@ -450,6 +492,7 @@ def product(lang, p, rel):
  </div>
 </div></div>
 <section class="sec wrap"><div class="sec-head"><h2 class="display h2">{t['related']}</h2></div><div class="rail">{''.join(card(r, lang) for r in rel)}</div></section>
+<section class="sec wrap seen" data-seen="{p['slug']}" hidden><div class="sec-head"><h2 class="display h2">{t['seen_title']}</h2></div><div class="rail" data-seen-rail></div></section>
 <div class="buybar"><div style="font-size:14px"><b id="bbname">{E(name)}</b></div><a class="btn btn--gold" data-buy href="{shop_url}">{t['buy']}</a></div>
 <script type="application/json" id="pdata">{json.dumps(pdata, ensure_ascii=False)}</script>'''
     prices = [s['price'] for s in p['sizes']] or [p['from']]
@@ -469,8 +512,30 @@ def about(lang):
     t = T[lang]
     body = f'''<section class="col-hero">{pic('story-sand', '', eager=True)}<div class="wrap"><p class="eyebrow" style="color:#fff">Twinkle Perfume</p><h1 class="display h1" style="font-size:clamp(44px,6vw,90px)">{t['about_title']}</h1></div></section>
 <section class="sec wrap"><div class="split"><div class="prose rv"><h2 class="display h2">{t['story_title']}</h2><p>{t['story_p']}</p><div class="stats">{''.join(f'<div><b data-count="{a}">{a}</b><small>{b}</small></div>' for a, b in t['stats'])}</div></div><div class="split__img rv">{pic('bottle-black', '')}</div></div></section>
-<section class="sec wrap" style="padding-top:0"><div class="sec-head"><div><p class="eyebrow">{t['branches_eyebrow']}</p><h2 class="display h2">{t['branches_title']}</h2></div></div><div class="branches">{''.join(f'<div class="branch"><b>{n}</b><span class="muted">{a}</span></div>' for n, a in t['branches'])}</div></section>'''
+<section class="sec wrap" style="padding-top:0"><div class="sec-head"><div><p class="eyebrow">{t['branches_eyebrow']}</p><h2 class="display h2">{t['branches_title']}</h2></div></div><div class="branches">{branches_html(lang)}</div></section>'''
     write(url(lang, 'pages/about'), layout(lang, 'pages/about', f'{t["about_title"]} | Twinkle Perfume', t['story_p'][:155], body, 'page-about'))
+
+
+def finder(lang):
+    t = T[lang]
+    qs = ''.join(f'<fieldset class="q" data-q="{i}"{"" if i == 0 else " hidden"}><legend class="display">{q}</legend><div class="q__opts">'
+                 + ''.join(f'<button type="button" class="q__opt" data-v="{v}">{lab}</button>' for v, lab in opts) + '</div></fieldset>' for i, (q, opts) in enumerate(t['quiz']))
+    body = f'''<section class="quiz wrap"><div class="quiz__bg" aria-hidden="true"><i></i><i></i></div>
+ <p class="eyebrow">{t['quiz_eyebrow']}</p><h1 class="display h1 quiz__title">{t['quiz_title']}</h1>
+ <div class="quiz__bar"><i></i></div><p class="quiz__step"><span id="qn">1</span> / {len(t['quiz'])}</p>
+ <form class="quiz__form" onsubmit="return false">{qs}<button type="button" class="link-arrow quiz__back" hidden>{t['back']}</button></form>
+ <div class="quiz__res" hidden><h2 class="display h2">{t['quiz_res']}</h2><div class="grid" id="qres"></div>
+ <p style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><button type="button" class="btn btn--ghost" data-q-again>{t['quiz_again']}</button><a class="btn" id="qwa" href="https://wa.me/{WA}">{ICON['wa']} {t['quiz_wa']}</a></p></div>
+</section>'''
+    write(url(lang, 'pages/finder'), layout(lang, 'pages/finder', f'{t["finder"]} | Twinkle Perfume', t['quiz_title'], body, 'page-finder'))
+
+
+def favorites(lang):
+    t = T[lang]
+    body = f'''<section class="sec wrap favs"><p class="eyebrow">Twinkle</p><h1 class="display h1">{t['fav_title']}</h1>
+ <p class="muted favs__empty" hidden>{t['fav_empty']}</p><div class="grid" id="favgrid" style="margin-top:34px"></div>
+ <p style="margin-top:28px"><a class="btn" id="favwa" href="https://wa.me/{WA}" hidden>{ICON['wa']} {t['fav_wa']}</a></p></section>'''
+    write(url(lang, 'pages/favorites'), layout(lang, 'pages/favorites', f'{t["fav_title"]} | Twinkle Perfume', t['fav_title'], body.replace('<section', '<section data-noindex', 1), 'page-favs'))
 
 
 def search_index(lang):
@@ -478,7 +543,9 @@ def search_index(lang):
     for p in P:
         eb, name, brand = display_name(p, lang)
         k = ' '.join([p['name'], p.get('inspired_en', ''), p.get('inspired_ar', ''), (p.get('ar') or {}).get('title', ''), p.get('name_ar', ''), ' '.join(p['cats'])])
-        out.append({'u': url(lang, 'products/' + p['slug']), 'n': name, 'i': eb, 't': img_src(p), 'p': price(lang, p['from']), 'k': k})
+        p60 = next((x['price'] for x in p['sizes'] if x['type'] == 'Perfume' and x['size'] == '60ML'), p['from'] or 0)
+        out.append({'u': url(lang, 'products/' + p['slug']), 'n': name, 'i': eb, 't': img_src(p), 'p': price(lang, p['from']), 'k': k,
+                    's': p['slug'], 'f': families(p), 'c': ' '.join(p['cats']), 'v': p60, 'b': int('best-sellers' in p['cats'])})
     write(url(lang) + 'search.json', json.dumps(out, ensure_ascii=False, separators=(',', ':')))
 
 
@@ -510,6 +577,8 @@ def main():
         for c in ('women', 'men', 'unisex', 'oils', 'best-sellers', 'accessories'):
             collection(lang, c); urls.append(url(lang, 'collections/' + c))
         about(lang); urls.append(url(lang, 'pages/about'))
+        finder(lang); urls.append(url(lang, 'pages/finder'))
+        favorites(lang)
         for p in P:
             same = [x for x in P if x['id'] != p['id'] and set(x['cats']) & (set(p['cats']) - {'oils', 'best-sellers'})]
             i = P.index(p)
